@@ -328,12 +328,5 @@ Run other round notebooks by replacing the filename. Paths and filenames are cas
 - Results depend on the chosen input difference, dataset construction, round count, train/test split, and model hyperparameters.
 - The supplied archive is composed of Jupyter notebooks; it does not provide a unified command-line pipeline or a pinned dependency lockfile.
 
-## References
-
-The project report discusses the cipher designs and prior neural-distinguisher work. Please consult the references section of the accompanying BTP-II report for the complete bibliographic entries, including the cited works on ASCON, ACE, FUTURE, Simeck, LLBC, and prior neural distinguishers.
-
----
-
 **Research project:** *Application of Machine Learning in Cryptanalysis*  
 **Institution:** Department of Computer Science and Engineering, Indian Institute of Technology Kharagpur  
-**Project phase:** BTP-II, Spring Semester 2025–26
